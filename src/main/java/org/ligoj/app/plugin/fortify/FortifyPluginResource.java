@@ -247,7 +247,7 @@ public class FortifyPluginResource extends AbstractToolPluginResource implements
 	}
 
 	@Override
-	public void link(final int subscription) throws Exception {
+	public void link(final int subscription) {
 		final Map<String, String> parameters = subscriptionResource.getParameters(subscription);
 
 		// Validate the project key
